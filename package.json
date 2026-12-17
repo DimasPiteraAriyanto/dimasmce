@@ -1,0 +1,61 @@
+{
+  "name": "dimasmce",
+  "version": "1.0.0",
+  "description": "DimasMCE + D'File Manager — Secure Rich Text Editor & Role-Based File Manager (TinyMCE Replacement)",
+  "author": "Dimas Pitera Ariyanto",
+  "type": "module",
+  "main": "dist/dimasmce.min.js",
+  "module": "dist/dimasmce.es.js",
+  "files": [
+    "dist",
+    "php",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/dimasmce.es.js",
+      "default": "./dist/dimasmce.min.js"
+    },
+    "./dist/dimasmce.min.css": "./dist/dimasmce.min.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [
+    "wysiwyg",
+    "rich-text-editor",
+    "file-manager",
+    "tiptap",
+    "dompurify",
+    "secure-editor",
+    "dimasmce"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@tiptap/core": "^2.11.5",
+    "@tiptap/extension-character-count": "^2.11.5",
+    "@tiptap/extension-color": "^2.11.5",
+    "@tiptap/extension-font-family": "^2.11.5",
+    "@tiptap/extension-highlight": "^2.11.5",
+    "@tiptap/extension-image": "^2.11.5",
+    "@tiptap/extension-link": "^2.11.5",
+    "@tiptap/extension-placeholder": "^2.11.5",
+    "@tiptap/extension-subscript": "^2.11.5",
+    "@tiptap/extension-superscript": "^2.11.5",
+    "@tiptap/extension-table": "^2.11.5",
+    "@tiptap/extension-table-cell": "^2.11.5",
+    "@tiptap/extension-table-header": "^2.11.5",
+    "@tiptap/extension-table-row": "^2.11.5",
+    "@tiptap/extension-text-align": "^2.11.5",
+    "@tiptap/extension-text-style": "^2.11.5",
+    "@tiptap/extension-underline": "^2.11.5",
+    "@tiptap/extension-youtube": "^2.11.5",
+    "@tiptap/pm": "^2.11.5",
+    "@tiptap/starter-kit": "^2.11.5",
+    "dompurify": "^3.2.4"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

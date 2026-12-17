@@ -1,0 +1,19 @@
+{
+  "name": "dimaspiteraariyanto/dimasmce",
+  "description": "DimasMCE + D'File Manager — Secure Rich Text Editor & Role-Based File Manager for PHP/CodeIgniter/Laravel",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Dimas Pitera Ariyanto"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "classmap": [
+      "php/core/DimasFMCore.php"
+    ]
+  }
+}
